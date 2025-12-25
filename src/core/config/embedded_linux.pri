@@ -13,6 +13,8 @@ gn_args += \
     ozone_platform=\"qt\" \
     toolkit_views=false
 
+gn_args += use_udev=false
+
 use?(icecc) {
     gn_args += use_debug_fission=false
 }
